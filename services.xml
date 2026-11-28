@@ -1,93 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 17:40">
-  <shop>
-    <name>BBF-PRO</name>
-    <company>BBF-PRO — Натяжные потолки в Москве и МО</company>
-    <url>https://bbf-pro.ru</url>
-    <currencies>
-      <currency id="RUR" rate="1"/>
-    </currencies>
-    <categories>
-      <category id="1">Натяжные потолки и освещение</category>
-    </categories>
-    <sets>
-      <set id="main-services">
-        <name>Услуги по монтажу натяжных потолков</name>
-        <url>https://bbf-pro.ru</url>
-      </set>
-    </sets>
-    <offers>
-      <offer id="1" available="true">
-        <name>Монтаж световых линий в натяжном потолке под ключ</name>
-        <url>https://bbf-pro.ru</url>
-        <price>2780</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Проектирование и монтаж световых линий в натяжном потолке под ключ в Москве и МО.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-
-      <offer id="2" available="true">
-        <name>Монтаж трековых светильников в натяжной потолок</name>
-        <url>https://bbf-pro.ru</url>
-        <price>1800</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Установка трековых систем освещения в тканевые потолки Heytex и полотна TEQTUM.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-
-      <offer id="3" available="true">
-        <name>Монтаж теневого профиля Euro Kraab</name>
-        <url>https://bbf-pro.ru</url>
-        <price>1500</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Монтаж теневого профиля и интеграция систем вентиляции в теневой зазор.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-
-      <offer id="4" available="true">
-        <name>Монтаж парящих натяжных потолков с подсветкой</name>
-        <url>https://bbf-pro.ru</url>
-        <price>2450</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Установка парящих потолков с контурной светодиодной подсветкой по проекту.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-
-      <offer id="5" available="true">
-        <name>Монтаж световых потолков</name>
-        <url>https://bbf-pro.ru</url>
-        <price>14500</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Проектирование и монтаж световых потолков с идеально равномерным светом без темных пятен.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-
-      <offer id="6" available="true">
-        <name>Установка скрытых ревизионных люков и щелевых диффузоров</name>
-        <url>https://bbf-pro.ru</url>
-        <price>6500</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <set-ids>main-services</set-ids>
-        <picture>https://selcdn.ru</picture>
-        <description>Монтаж люков скрытого типа и индивидуальных щелевых диффузоров вентиляции в натяжной потолок.</description>
-        <param name="Регион">Москва и Московская область</param>
-      </offer>
-    </offers>
-  </shop>
+<yml_catalog date="2026-11-28 11:53">
+<shop>
+<name>BBF-PRO</name>
+<company>BBF-PRO — Натяжные потолки в Москве и МО</company>
+<url>https://bbf-pro.ru</url>
+<currencies>
+<currency id="RUR" rate="1"/>
+</currencies>
+<categories>
+<category id="1">Натяжные потолки и освещение</category>
+</categories>
+<sets>
+<set id="main-services">
+<name>Услуги по монтажу натяжных потолков</name>
+<url>https://bbf-pro.ru</url>
+</set>
+</sets>
+<offers>
+<offer id="1" available="true">
+<name>Монтаж световых линий в натяжном потолке под ключ</name>
+<url>https://bbf-pro.ru</url>
+<price>2780</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Проектирование и монтаж световых линий в натяжном потолке под ключ в Москве и МО.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+<offer id="2" available="true">
+<name>Монтаж трековых светильников в натяжной потолок</name>
+<url>https://bbf-pro.ru</url>
+<price>1800</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Установка трековых систем освещения в тканевые потолки Heytex и полотна TEQTUM.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+<offer id="3" available="true">
+<name>Монтаж теневого профиля Euro Kraab</name>
+<url>https://bbf-pro.ru</url>
+<price>1500</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Монтаж теневого профиля и интеграция систем вентиляции в теневой зазор.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+<offer id="4" available="true">
+<name>Монтаж парящих натяжных потолков с подсветкой</name>
+<url>https://bbf-pro.ru</url>
+<price>2450</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Установка парящих потолков с контурной светодиодной подсветкой по проекту.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+<offer id="5" available="true">
+<name>Монтаж световых потолков</name>
+<url>https://bbf-pro.ru</url>
+<price>14500</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Проектирование и монтаж световых потолков с идеально равномерным светом без темных пятен.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+<offer id="6" available="true">
+<name>Установка скрытых ревизионных люков и щелевых диффузоров</name>
+<url>https://bbf-pro.ru</url>
+<price>6500</price>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<set-ids>main-services</set-ids>
+<picture>https://selcdn.ru</picture>
+<description>Монтаж люков скрытого типа и индивидуальных щелевых диффузоров вентиляции в натяжной потолок.</description>
+<param name="Регион">Москва и Московская область</param>
+<param name="Рейтинг">5</param>
+<param name="Число отзывов">33</param>
+<param name="Годы опыта">19</param>
+<param name="Конверсия">1</param>
+</offer>
+</offers>
+</shop>
 </yml_catalog>
